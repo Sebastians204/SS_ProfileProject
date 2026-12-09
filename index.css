@@ -2,8 +2,8 @@
 @import url('https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700&family=Dancing+Script:wght@400;500;600;700&display=swap');
 
 :root {
-  --bg:        #e5d7bf;
-  --navy:      #1d3557;
+  --bg:        #aa87c4;
+  --navy:      #563a6b;
   --blue:      #2a6fa8;
   --yellow:    #ffd166;
   --coral:     #f07167;
@@ -17,7 +17,8 @@
 /* =========================
    GLOBAL / RESET
 ========================= */
-
+body { cursor: image-set(url("cursor.png") 7x) 0 0, auto; }
+a, button { cursor: image-set(url("pointer.png") 7x) 0 0, pointer; }
 *, *::before, *::after {
   box-sizing: border-box;
   margin: 0;
@@ -190,7 +191,7 @@ a:hover {
   aspect-ratio: 1 / 1;
   max-width: none;
   border-radius: 50%;
-  border: 4px solid var(--navy);
+  border: 6px solid var(--navy);
   object-fit: cover;
   display: block;
 }
