@@ -1,110 +1,122 @@
-  <!DOCTYPE html>
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <!-- Update these (from Curator Guide) -->
-  <meta name="description" content="Senior, Profile" />
-  <meta name="keywords" content="portfolio, Senior, projects, programming, web development, profile" />
-  <meta name="author" content="Sebastian Santos" />
+  <meta name="description" content="Personal Profile" />
+  <meta name="keywords" content="profile, biography, contact, interests" />
+  <meta name="author" content="Person's Name" />
 
-  <title>SS - Profile Project | Contacts </title>
+  <title>Personal Profile | Home</title>
 
-  <!-- Main stylesheet -->
   <link rel="stylesheet" href="index.css" />
+  <link rel="icon" type="image/x-icon" href="avatar.png" />
 
-  <!-- Optional favicon (put your icon file in the same folder) -->
-  <link rel="icon" type="image/x-icon" href="Avatar.png" height="90%" />
-
-  <!-- Optional fonts (only keep if your CSS uses them) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&display=swap" rel="stylesheet" />
-</head>
-<body>
 
+  <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700&family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+</head>
+
+<body>
 
   <!-- NAVBAR -->
   <header>
     <nav class="navbar">
       <div class="navbar-left">
-        <!-- Replace logo.png with your own image file -->
-      
+        <!-- Optional logo -->
       </div>
-
-
-      </ul>
     </nav>
   </header>
 
-   <!-- MAIN CONTENT -->
+  <!-- MAIN CONTENT -->
   <main class="home-card">
 
-    <!-- ABOUT / BIO CARD -->
+    <!-- PROFILE CARD -->
     <section class="resource-card">
       <div class="bio">
         <div class="bio-pic">
-          <!-- Replace profile.jpg with your own image file -->
-          <img src="Avatar.png" alt="Your Photo" />
+          <img src="lv.png" alt="Profile Picture" />
         </div>
 
         <div class="bio-text">
-          <br>
-          <h1>Contact Me</h1>
+          <h1>Lidia Velasquez</h1>
+          <h4>Web & App Development</h4>
+          <p>[Short introduction or personal tagline]</p>
         </div>
       </div>
     </section>
 
-
-   <!-- ABOUT / BIO CARD -->
+    <!-- CONTACT INFORMATION -->
     <section class="resource-card">
+      <div class="sixseven">
+        <h1>Contact Information</h1>
 
-        <div class="sixseven">
-          <h1>Email</h1>
-          <h3>Sebastians203@nycstudents.net</h3>
-          <h1>LinkedIn</h1>
-<h3><a href="https://www.linkedin.com/in/sebastian-santos-6389b7369/" target="_blank">LinkedIn Profile</a></h3>          <h1>Unity</h1>
-           <a href="https://play.unity.com/en/user/d5941c7a-4607-4c2f-8d0a-f0f5f5ccd00d"><h3>Ssantos203</h3></a>
-           <h1>Instagram</h1>
-          <h3>@Sebas040109</h3>
-        </div>
-        <br>
+        <h3>Email</h3>
+        <p>[Email Address]</p>
+
+        <h3>LinkedIn</h3>
+        <h3><a href="#" target="_blank">LinkedIn Profile</a></h3>
+
+        <h3>Instagram</h3>
+        <p>[Instagram Username]</p>
+
+        <h3>Other</h3>
+        <p>[Other Website or Social Media]</p>
       </div>
     </section>
 
-
-   <!-- ABOUT / BIO CARD -->
+    <!-- ABOUT ME -->
     <section class="resource-card">
+      <div class="sixseven">
+        <h1>About Me</h1>
 
-        <div class="sixseven">
-          <h1>
-            About Me!
-          </h1>
-
-          <p>My name is Sebastian. I'm currently attending Thomas A. Edison Career and Technical High School (Class of 2027) in the Web & App Devlopment CTE Course. Some of my interests include hiking, soccer, and eating. </p>
-        </div>
-        <br>
+        <p>
+          [Write a short biography about the person.
+          Include their background, education, interests,
+          and anything else they would like people to know.]
+        </p>
       </div>
     </section>
 
+    <!-- INTERESTS -->
+    <section class="resource-card">
+      <div class="sixseven">
+        <h1>Interests & Hobbies</h1>
 
+        <p>[Interest 1]</p>
+        <p>[Interest 2]</p>
+        <p>[Interest 3]</p>
+        <p>[Interest 4]</p>
+      </div>
+    </section>
 
+    <!-- GOALS -->
+    <section class="resource-card">
+      <div class="sixseven">
+        <h1>Goals & Aspirations</h1>
 
+        <p>
+          [Write about the person's future goals,
+          ambitions, and what they hope to accomplish.]
+        </p>
+      </div>
+    </section>
 
-
-
-
+  </main>
 
   <!-- FOOTER -->
-  <footer class="resource-card">
-    <p>© <span id="year"></span> Sebastian Santos | Senior Fall Portfolio | May 2026</p>
+  <footer class="full-footer">
+    <p>© <span id="year"></span> Sebastian Santps | Personal Profile | December 2026</p>
   </footer>
 
   <script>
     // Auto-updates the year in the footer
     document.getElementById("year").textContent = new Date().getFullYear();
   </script>
-  </main>
-  </body>
-  </html>
+
+</body>
+</html>

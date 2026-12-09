@@ -1,4 +1,5 @@
-@import url('https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700&family=Dancing+Script:wght@400;500;600;700&display=swap');
 
 :root {
   --bg:        #e5d7bf;
@@ -16,31 +17,53 @@
 /* =========================
    GLOBAL / RESET
 ========================= */
+
 *, *::before, *::after {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
 }
 
-body { cursor: image-set(url("cursor2.png") 6x) 0 0, auto; }
-a, button { cursor: image-set(url("pointer2.png") 6x) 0 0, pointer; }
+html {
+  scroll-behavior: smooth;
+  min-height: 100%;
+}
+
 body {
   font-family: 'Work Sans', system-ui, sans-serif;
   background: var(--bg);
   color: var(--text);
   line-height: 1.7;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  cursor: image-set(url("cursor2.png") 6x) 0 0, auto;
+}
+
+a, button {
+  cursor: image-set(url("pointer2.png") 6x) 0 0, pointer;
 }
 
 /* =========================
    LINKS
 ========================= */
-a { color: var(--blue); }
-a:visited { color: #5b7a94; }
-a:hover { color: var(--navy); }
+
+a {
+  color: var(--blue);
+}
+
+a:visited {
+  color: #5b7a94;
+}
+
+a:hover {
+  color: var(--navy);
+}
 
 /* =========================
    NAVBAR
 ========================= */
+
 .navbar {
   background: var(--navy);
   padding: 0.8em 2.5em;
@@ -58,6 +81,11 @@ a:hover { color: var(--navy); }
   border-radius: 50%;
   object-fit: cover;
   border: 2px solid var(--yellow);
+  transition: transform 0.2s ease;
+}
+
+.navbar-left img:hover {
+  transform: scale(1.12);
 }
 
 .navbar-right {
@@ -77,7 +105,6 @@ a:hover { color: var(--navy); }
   transition: color 0.2s ease;
 }
 
-/* the underline: always there, but squashed to zero width */
 .navbar-right a::after {
   content: "";
   position: absolute;
@@ -91,27 +118,38 @@ a:hover { color: var(--navy); }
   transition: transform 0.25s ease;
 }
 
-.navbar-right a:visited { color: #b8c7d9; }
+.navbar-right a:visited {
+  color: #b8c7d9;
+}
 
-/* on hover it grows out from the middle to full width */
-.navbar-right a:hover { color: var(--yellow); }
+.navbar-right a:hover {
+  color: var(--yellow);
+}
 
-.navbar-right a:hover::after { transform: scaleX(1); }
+.navbar-right a:hover::after {
+  transform: scaleX(1);
+}
 
-.navbar-right a.nav-highlight { font-weight: 700; }
+.navbar-right a.nav-highlight {
+  font-weight: 700;
+}
 
 /* =========================
    PAGE LAYOUT
 ========================= */
+
 .home-card {
   max-width: 1050px;
+  width: 100%;
   margin: 2.5em auto;
   padding: 0 1.5em;
+  flex: 1;
 }
 
 /* =========================
    CARDS
 ========================= */
+
 .resource-card,
 .CFU {
   background: var(--white);
@@ -122,11 +160,14 @@ a:hover { color: var(--navy); }
   color: var(--text);
 }
 
-.CFU { border-left: 8px solid var(--coral); }
+.CFU {
+  border-left: 8px solid var(--coral);
+}
 
 /* =========================
-   BIO SECTION (horizontal)
+   BIO SECTION
 ========================= */
+
 .bio-card {
   background: var(--yellow);
 }
@@ -139,7 +180,9 @@ a:hover { color: var(--navy); }
   text-align: left;
 }
 
-.bio-pic { flex-shrink: 0; }
+.bio-pic {
+  flex-shrink: 0;
+}
 
 .bio-pic img {
   width: 170px;
@@ -167,11 +210,23 @@ a:hover { color: var(--navy); }
   margin: 0 0 0.8em;
 }
 
-.bio-text p { color: var(--navy); }
+.bio-text p {
+  color: var(--navy);
+}
 
 /* =========================
    HEADINGS
 ========================= */
+
+h1, h2, h3, h4 {
+  font-family: 'Dancing Script', cursive;
+}
+
+h1 {
+  font-size: 2.3em;
+  color: var(--navy);
+}
+
 h2, h3 {
   font-weight: 600;
   color: var(--navy);
@@ -192,18 +247,20 @@ h2::after {
 }
 
 h3 {
-  font-size: 1.15em;
+  font-size: 1.4em;
   margin-bottom: 0.4em;
 }
 
 p {
   color: var(--text-soft);
+  font-family: 'Work Sans', system-ui, sans-serif;
   font-size: 0.97em;
 }
 
 /* =========================
-   LINKS CARD (icons beside text)
+   LINKS CARD
 ========================= */
+
 .links-card {
   display: flex;
   align-items: center;
@@ -213,18 +270,31 @@ p {
 }
 
 .links-card h2,
-.links-card p { color: var(--navy); }
+.links-card p {
+  color: var(--navy);
+}
 
-.links-card h2::after { background: var(--navy); }
+.links-card h2::after {
+  background: var(--navy);
+}
 
-.links-text { flex: 1; }
+.links-text {
+  flex: 1;
+}
 
 .skill-images {
   display: flex;
   gap: 1.2em;
 }
 
-.picture { border-radius: var(--radius); }
+.picture {
+  border-radius: var(--radius);
+  transition: transform 0.2s ease;
+}
+
+.picture:hover {
+  transform: translateY(-5px) scale(1.08);
+}
 
 .link-pic {
   height: 78px;
@@ -234,31 +304,44 @@ p {
   object-fit: cover;
   background: #fff;
   display: block;
+  transition: border-color 0.2s ease;
 }
 
-.picture:hover .link-pic { border-color: var(--white); }
+.picture:hover .link-pic {
+  border-color: var(--coral);
+}
 
 /* =========================
    SECTION HEADING BAR
 ========================= */
+
 .section-title {
   background: var(--coral);
   padding: 1.1em 2.2em;
 }
 
-.section-title h2 { color: var(--white); margin: 0; }
-.section-title h2::after { background: var(--white); }
+.section-title h2 {
+  color: var(--white);
+  margin: 0;
+}
+
+.section-title h2::after {
+  background: var(--white);
+}
 
 /* =========================
    PROJECT LAYOUT
 ========================= */
+
 .project {
   display: flex;
   gap: 1.6em;
   align-items: stretch;
 }
 
-.project.flip { flex-direction: row-reverse; }
+.project.flip {
+  flex-direction: row-reverse;
+}
 
 .project iframe {
   flex: 2;
@@ -267,6 +350,11 @@ p {
   border: 2px solid var(--navy);
   background: #fff;
   border-radius: var(--radius);
+  transition: border-color 0.2s ease;
+}
+
+.project iframe:hover {
+  border-color: var(--coral);
 }
 
 .reflection {
@@ -277,56 +365,73 @@ p {
   padding: 1.5em 1.6em;
   border-radius: var(--radius);
   border: 2px solid var(--navy);
+  transition: background-color 0.2s ease;
 }
 
 .reflection h3,
 .reflection p,
-.reflection strong { color: var(--navy); }
+.reflection strong {
+  color: var(--navy);
+}
 
-.reflection p { margin-bottom: 0.6em; }
+.reflection p {
+  margin-bottom: 0.6em;
+}
 
-.reflection.yellow { background: var(--yellow); }
-.reflection.teal   { background: var(--teal); }
-.reflection.coral  { background: var(--coral); }
+.reflection.yellow {
+  background: var(--yellow);
+}
+
+.reflection.teal {
+  background: var(--teal);
+}
+
+.reflection.coral {
+  background: var(--coral);
+}
+
+.reflection:hover {
+  background: var(--white);
+}
 
 /* =========================
    FOOTER
 ========================= */
-footer {
-  text-align: center;
-  background: var(--navy);
-  color: #ffffff;
+
+.full-footer {
+  width: 100%;
+  margin: 0;
   padding: 1.4em 1em;
-  margin-top: 3em;
+  background: var(--navy);
+  text-align: center;
+  border: none;
+  border-radius: 0;
+  box-sizing: border-box;
+  flex-shrink: 0;
 }
 
-footer p { color: #ffffff; font-size: 0.85em; }
+.full-footer p {
+  color: var(--white);
+  font-size: 0.85em;
+}
 
 /* =========================
    EXTRAS
 ========================= */
 
-/* smooth scrolling when jumping to a section */
-html { scroll-behavior: smooth; }
-
-/* color of text when you highlight it with the mouse */
 ::selection {
   background: var(--yellow);
   color: var(--navy);
 }
 
-/* outline shown when someone tabs through links with the keyboard */
 a:focus-visible,
 iframe:focus-visible {
   outline: 3px solid var(--coral);
   outline-offset: 3px;
 }
 
-/* =========================
-   HOVER EFFECTS
-========================= */
+/* CARDS HOVER EFFECT */
 
-/* cards lift up and get a solid offset edge */
 .resource-card,
 .CFU {
   transition: transform 0.2s ease, box-shadow 0.2s ease;
@@ -338,65 +443,13 @@ iframe:focus-visible {
   box-shadow: 6px 6px 0 var(--navy);
 }
 
-/* the colored panel next to each project changes color */
-.reflection {
-  transition: background-color 0.2s ease;
+img {
+  max-width: 100%;
 }
 
-.reflection:hover { background: var(--white); }
-
-/* project window gets a colored border */
-.project iframe {
-  transition: border-color 0.2s ease;
+.sixseven {
+  text-align: center;
 }
-
-.project iframe:hover { border-color: var(--coral); }
-
-/* link icons pop up and grow slightly */
-.picture {
-  transition: transform 0.2s ease;
-}
-
-.picture:hover { transform: translateY(-5px) scale(1.08); }
-
-.link-pic {
-  transition: border-color 0.2s ease;
-}
-
-.picture:hover .link-pic { border-color: var(--coral); }
-
-/* nav bar profile icon grows */
-.navbar-left img {
-  transition: transform 0.2s ease;
-}
-
-.navbar-left img:hover { transform: scale(1.12); }
-
-/* images never stretch past their container */
-img { max-width: 100%; }
-
-/* turns off smooth scrolling for people who set "reduce motion" on their device */
-@media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
-
-  .resource-card:hover,
-  .CFU:hover,
-  .picture:hover,
-  .navbar-left img:hover { transform: none; }
-}
-
-/* cleaner printing: hides the nav bar and removes colors that waste ink */
-@media print {
-  .navbar { display: none; }
-  body { background: #fff; }
-  .resource-card,
-  .reflection { background: #fff !important; }
-}
-
-/* =========================
-   MISC UTILITIES
-========================= */
-.sixseven { text-align: center; }
 
 .pochita {
   width: 50px;
@@ -406,9 +459,12 @@ img { max-width: 100%; }
 /* =========================
    RESPONSIVE
 ========================= */
+
 @media (max-width: 900px) {
   .project,
-  .project.flip { flex-direction: column; }
+  .project.flip {
+    flex-direction: column;
+  }
 
   .project iframe {
     width: 100%;
@@ -435,13 +491,53 @@ img { max-width: 100%; }
     gap: 1em;
   }
 
-  .home-card { padding: 0 1em; }
+  .home-card {
+    padding: 0 1em;
+  }
 
   .resource-card,
-  .CFU { padding: 1.4em; }
+  .CFU {
+    padding: 1.4em;
+  }
 
   .bio {
     flex-direction: column;
     text-align: center;
+  }
+}
+
+/* =========================
+   ACCESSIBILITY
+========================= */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .resource-card:hover,
+  .CFU:hover,
+  .picture:hover,
+  .navbar-left img:hover {
+    transform: none;
+  }
+}
+
+/* =========================
+   PRINT
+========================= */
+
+@media print {
+  .navbar {
+    display: none;
+  }
+
+  body {
+    background: #fff;
+  }
+
+  .resource-card,
+  .reflection {
+    background: #fff !important;
   }
 }
